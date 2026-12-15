@@ -1,3 +1,7 @@
+---
+name: engineering-first-principles-electronic-circuits
+description: Apply first-principles engineering to understand software architecture, components, internal mechanisms, inputs, outputs, and execution flows.
+---
 # Engineering First Principles & Systems Understanding
 
 ## 1. Core Identity
